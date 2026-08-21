@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Wed Aug 19 16:27:32 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/timer_ip_lab/obj_dir/simple_timer.vcd"
+[dumpfile_mtime] "Wed Aug 19 16:26:09 2026"
+[dumpfile_size] 1283
+[savefile] "/home/lab-user/Desktop/timer_ip_lab/obj_dir/output.gtkw"
+[timestart] 0
+[size] 960 857
+[pos] -1 -248
+*-16.278637 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 160
+[sst_expanded] 1
+[sst_vpaned_height] 238
+@28
+TOP.simple_timer_tb.clk
+TOP.simple_timer_tb.done
+@22
+TOP.simple_timer_tb.load_val[7:0]
+@28
+TOP.simple_timer_tb.rst
+TOP.simple_timer_tb.start
+[pattern_trace] 1
+[pattern_trace] 0

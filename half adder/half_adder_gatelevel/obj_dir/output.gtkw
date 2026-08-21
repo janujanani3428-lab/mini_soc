@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Tue Aug 18 07:09:34 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/verilator_lab_project/half_adder_gatelevel/obj_dir/half_adder_gatelevel.vcd"
+[dumpfile_mtime] "Tue Aug 18 07:08:38 2026"
+[dumpfile_size] 507
+[savefile] "/home/lab-user/Desktop/verilator_lab_project/half_adder_gatelevel/obj_dir/output.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-13.683677 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 80
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.half_adder_gatelevel_tb.a
+TOP.half_adder_gatelevel_tb.b
+TOP.half_adder_gatelevel_tb.carry
+TOP.half_adder_gatelevel_tb.sum
+[pattern_trace] 1
+[pattern_trace] 0

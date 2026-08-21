@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Tue Aug 18 08:53:50 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/vetrilator_project/jk_flipflop/obj_dir/jk_ff_async.vcd"
+[dumpfile_mtime] "Tue Aug 18 08:48:11 2026"
+[dumpfile_size] 760
+[savefile] "/home/lab-user/Desktop/vetrilator_project/jk_flipflop/obj_dir/output.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-4.800581 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 90
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.jk_ff_tb.clk
+TOP.jk_ff_tb.j
+TOP.jk_ff_tb.k
+TOP.jk_ff_tb.preset
+TOP.jk_ff_tb.q
+TOP.jk_ff_tb.qn
+[pattern_trace] 1
+[pattern_trace] 0

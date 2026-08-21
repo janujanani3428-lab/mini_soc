@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Tue Aug 18 09:13:05 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/vetrilog/simple_up_counter/obj_dir/up_counter_4bit.vcd"
+[dumpfile_mtime] "Tue Aug 18 09:10:30 2026"
+[dumpfile_size] 898
+[savefile] "/home/lab-user/Desktop/vetrilog/simple_up_counter/obj_dir/output.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-6.112290 24 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 130
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.up_counter_tb.clk
+@22
+TOP.up_counter_tb.count[3:0]
+@28
+TOP.up_counter_tb.reset
+[pattern_trace] 1
+[pattern_trace] 0

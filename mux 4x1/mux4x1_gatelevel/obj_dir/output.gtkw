@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Tue Aug 18 06:00:49 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/verilatorr_lab_project/mux4x1_gatelevel/obj_dir/mux4x1_gatelevel.vcd"
+[dumpfile_mtime] "Tue Aug 18 05:21:25 2026"
+[dumpfile_size] 702
+[savefile] "/home/lab-user/Desktop/verilatorr_lab_project/mux4x1_gatelevel/obj_dir/output.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-13.756679 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@22
+TOP.mux4x1_gatelevel_tb.in[3:0]
+@28
+TOP.mux4x1_gatelevel_tb.out
+TOP.mux4x1_gatelevel_tb.sel[1:0]
+[pattern_trace] 1
+[pattern_trace] 0

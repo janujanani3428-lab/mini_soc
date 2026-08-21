@@ -1,0 +1,23 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Wed Aug 19 10:58:06 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/metastability_lab/obj_dir/dump.vcd"
+[dumpfile_mtime] "Wed Aug 19 10:57:35 2026"
+[dumpfile_size] 560
+[savefile] "/home/lab-user/Desktop/metastability_lab/obj_dir/output.gtkw"
+[timestart] 0
+[size] 950 600
+[pos] -1 -1
+*-5.008853 7 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.metastability_tb.async_in
+TOP.metastability_tb.clk
+TOP.metastability_tb.sampled
+[pattern_trace] 1
+[pattern_trace] 0

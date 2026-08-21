@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Wed Aug 19 16:10:04 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/reset_lab/obj_dir/async_reset.vcd"
+[dumpfile_mtime] "Wed Aug 19 16:09:40 2026"
+[dumpfile_size] 516
+[savefile] "/home/lab-user/Desktop/reset_lab/obj_dir/output.gtkw"
+[timestart] 0
+[size] 950 600
+[pos] -1 -1
+*-3.558967 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 80
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.async_reset_tb.clk
+TOP.async_reset_tb.d
+TOP.async_reset_tb.q
+TOP.async_reset_tb.rst_n
+[pattern_trace] 1
+[pattern_trace] 0

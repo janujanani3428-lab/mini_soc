@@ -1,0 +1,23 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Wed Aug 19 15:42:56 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/cdc_synchronizer/obj_dir/dump.vcd"
+[dumpfile_mtime] "Wed Aug 19 15:42:33 2026"
+[dumpfile_size] 593
+[savefile] "/home/lab-user/Desktop/cdc_synchronizer/obj_dir/output.gtkw"
+[timestart] 0
+[size] 950 600
+[pos] -1 -1
+*-4.923964 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.cdc_sync_tb.async_in
+TOP.cdc_sync_tb.clk
+TOP.cdc_sync_tb.synced
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.3.119 (w)1999-2024 BSI
+[*] Wed Aug 19 16:40:28 2026
+[*]
+[dumpfile] "/home/lab-user/Desktop/mini_soc/obj_dir/dump.vcd"
+[dumpfile_mtime] "Wed Aug 19 16:39:56 2026"
+[dumpfile_size] 1825
+[savefile] "/home/lab-user/Desktop/mini_soc/obj_dir/output.gtkw"
+[timestart] 0
+[size] 950 600
+[pos] -1 -1
+*-5.932425 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] TOP.
+[sst_width] 260
+[signals_width] 150
+[sst_expanded] 1
+[sst_vpaned_height] 148
+@28
+TOP.mini_soc_tb.alu_sel
+TOP.mini_soc_tb.clk
+TOP.mini_soc_tb.mux_sel
+TOP.mini_soc_tb.rst
+TOP.mini_soc_tb.soc_out[1:0]
+[pattern_trace] 1
+[pattern_trace] 0
